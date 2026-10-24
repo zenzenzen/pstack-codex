@@ -1,0 +1,106 @@
+{
+  "repository": "https://github.com/cursor/plugins",
+  "revision": "9580c23696ac8d7abed0c166f2f9918800afb819",
+  "subdirectory": "pstack",
+  "version": "0.15.32",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Lauren Tan",
+  "files": [
+    {
+      "upstream_path": "pstack/LICENSE",
+      "git_blob_sha1": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25",
+      "snapshot_path": "upstream/pstack/LICENSE.txt",
+      "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e"
+    },
+    {
+      "upstream_path": "pstack/plugin.json",
+      "git_blob_sha1": "62fb31e8b272a7b0164843feb16a32aa6bb6d22e",
+      "snapshot_path": "upstream/pstack/plugin.json.txt",
+      "sha256": "2197363ebd8e7995e2a57417b1fc5fd23f40a4139f9c50634feca61effd23615"
+    },
+    {
+      "upstream_path": "pstack/skills/poteto-mode/playbooks/multi-phase-plan.md",
+      "git_blob_sha1": "27e99947bd20575e2ff503dbfba985a4f0fa298e",
+      "snapshot_path": "upstream/pstack/skills/poteto-mode/playbooks/multi-phase-plan.md.txt",
+      "sha256": "5f239457bfdec3345c92caa06c59bf0257c662b89353f25a1c02ea942dcd00b1"
+    },
+    {
+      "upstream_path": "pstack/skills/poteto-mode/playbooks/investigation.md",
+      "git_blob_sha1": "cd119f04f23e0b7acb3f8cc5ba13ce4ab7aa6c7d",
+      "snapshot_path": "upstream/pstack/skills/poteto-mode/playbooks/investigation.md.txt",
+      "sha256": "dc66bcf6af3a074fc7f67aa5e12b93ef571a4fb4d8e17f2f1af5ae5359f42e46"
+    },
+    {
+      "upstream_path": "pstack/skills/why/references/epistemics.md",
+      "git_blob_sha1": "b18abf41dfa245ee55e94f1b3a80c0b750eb10cf",
+      "snapshot_path": "upstream/pstack/skills/why/references/epistemics.md.txt",
+      "sha256": "d54a2361b2d5973bc3fe2edf62f446d87935974d4b40d47f23b9529f956ca758"
+    },
+    {
+      "upstream_path": "pstack/skills/interrogate/SKILL.md",
+      "git_blob_sha1": "94946d22d8bf896bfcc2c54d363df5af3d17b4ca",
+      "snapshot_path": "upstream/pstack/skills/interrogate/SKILL.md.txt",
+      "sha256": "a16dfe179005abc22a4651b82f25b0c8ab953284276efe4e6dc341958fb63647"
+    },
+    {
+      "upstream_path": "pstack/skills/create-verification-skill/SKILL.md",
+      "git_blob_sha1": "140d033a001e8d27acd14b06004506c43053b199",
+      "snapshot_path": "upstream/pstack/skills/create-verification-skill/SKILL.md.txt",
+      "sha256": "d353973547bf8ad8977eca645f4cd4feaed0d32f4b43d1448f906b0a76c4d694"
+    },
+    {
+      "upstream_path": "pstack/skills/maintain-verification-skill/SKILL.md",
+      "git_blob_sha1": "a2680b91fead45a0b4963d8c367a854956bea59d",
+      "snapshot_path": "upstream/pstack/skills/maintain-verification-skill/SKILL.md.txt",
+      "sha256": "515c0eaa054b3f6be1b1fb06f2c2f173c80fddb58bbcac57576f89c479bc68e8"
+    },
+    {
+      "upstream_path": "pstack/skills/principle-prove-it-works/SKILL.md",
+      "git_blob_sha1": "5dc14a3b06f9d579e5c17cd8a7242f432ddb3125",
+      "snapshot_path": "upstream/pstack/skills/principle-prove-it-works/SKILL.md.txt",
+      "sha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2"
+    },
+    {
+      "upstream_path": "pstack/skills/poteto-mode/SKILL.md",
+      "git_blob_sha1": "21993f546032ca37671d5f1caf39c9a82ab4fa9d",
+      "snapshot_path": "upstream/pstack/skills/poteto-mode/SKILL.md.txt",
+      "sha256": "2755f102e7a6d0496b429d1031a22fb353e1f3d523543367caeaae5c4ed6f544"
+    },
+    {
+      "upstream_path": "pstack/skills/how/SKILL.md",
+      "git_blob_sha1": "67edc340d4d8a9c7ab0b9e08c663e0e63b8d9125",
+      "snapshot_path": "upstream/pstack/skills/how/SKILL.md.txt",
+      "sha256": "08a00079bb15b4258874ac3ff62d4ca7e94350ffedb521d0fd296dc9dd21904e"
+    },
+    {
+      "upstream_path": "pstack/skills/why/SKILL.md",
+      "git_blob_sha1": "b5fe93f8b78f58b06e0bf245a6b5b8faae4300e8",
+      "snapshot_path": "upstream/pstack/skills/why/SKILL.md.txt",
+      "sha256": "144d42e7712723d763e607bc0a969e5f1cdf83ec7228519d87677cc534571bed"
+    },
+    {
+      "upstream_path": "pstack/skills/setup-pstack/SKILL.md",
+      "git_blob_sha1": "cb61b8d3ee5d2a1b8fa403d8b99ed8d2e18f77df",
+      "snapshot_path": "upstream/pstack/skills/setup-pstack/SKILL.md.txt",
+      "sha256": "b45512f6ca5e96e81681984683b7472bfe892581da3a89a73cca4159438f29ed"
+    },
+    {
+      "upstream_path": "pstack/skills/poteto-mode/scripts/package.json",
+      "git_blob_sha1": "d8abe49ad0eafd10d302e8c6a9a0a95c5e6fb0ef",
+      "snapshot_path": "upstream/pstack/skills/poteto-mode/scripts/package.json.txt",
+      "sha256": "fd511a0c01f522e0c781ddd8eccea0e91697a0856c6e6a3261de78a6a0287c72"
+    },
+    {
+      "upstream_path": "pstack/skills/interrogate/references/rubric.md",
+      "git_blob_sha1": "8dab195ab840554bfe5e74e9b5ca0d9edbe9b496",
+      "snapshot_path": "upstream/pstack/skills/interrogate/references/rubric.md.txt",
+      "sha256": "0f9c6bdb0b96e26dbde5f6407f417e0c02f54080e7a1268d8994f3c3ec6c5ac0"
+    },
+    {
+      "upstream_path": "pstack/skills/interrogate/references/lead-judgment.md",
+      "git_blob_sha1": "3b41346c9c3f5c35453d34f1c77374b7e9346aa9",
+      "snapshot_path": "upstream/pstack/skills/interrogate/references/lead-judgment.md.txt",
+      "sha256": "355f5195a76bc75a655125292369f2a8231a2b61fabe5188d8f1386060922b87"
+    }
+  ]
+}
