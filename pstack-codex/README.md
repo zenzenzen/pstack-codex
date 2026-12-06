@@ -1,5 +1,7 @@
 # pstack-codex
 
+![pstack for Codex: Plan, review, and verify changes in Codex.](.github/branding/banner.jpg)
+
 A small Codex adaptation of Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/9580c23696ac8d7abed0c166f2f9918800afb819/pstack) for planning, investigation/review and verification. Adapter version 0.1.0; source version 0.15.32.
 
 This directory is published on the `codex/pstack-adapter` branch of [zenzenzen/pstack-codex](https://github.com/zenzenzen/pstack-codex), a GitHub-native fork of the full `cursor/plugins` repository. The fork retains upstream repository history. The Codex implementation is isolated here; the original `pstack/` remains unchanged. See [provenance](docs/PROVENANCE.md), [changes](docs/CHANGES.md) and the retained [MIT license](LICENSE).
