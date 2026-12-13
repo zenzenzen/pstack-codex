@@ -5,7 +5,7 @@ description: Investigate how or why a subsystem works, or review a named change 
 
 # Investigate or review
 
-Read [boundaries](../../../docs/BOUNDARIES.md) and [capabilities](../../../docs/CAPABILITIES.md). Adapted from pstack's investigation, how, why and interrogate workflows; see [provenance](../../../docs/PROVENANCE.md).
+Resolve symlinked skill paths before following references. Read the [boundaries](../../../docs/BOUNDARIES.md). Check [host capabilities](../../../docs/CAPABILITIES.md) only if a needed tool or mode is uncertain. Adapted from pstack's investigation, how, why and interrogate workflows; see [provenance](../../../docs/PROVENANCE.md).
 
 State the question or intended behavior and scope the evidence. For a review, resolve the user's base and candidate; do not assume main or a committed HEAD. Inspect staged and unstaged changes separately when relevant. If history is missing, review named current files and state that change attribution is unavailable.
 
