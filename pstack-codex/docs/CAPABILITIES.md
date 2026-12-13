@@ -20,4 +20,8 @@ At workflow start record: target root; allowed writes; network restrictions; req
 
 Browser and filesystem tools may require host approval. Do not downgrade permissions or switch channels to evade a denial. A read-only plan can always describe the unexecuted path.
 
+## Astra 6.2 and 6.3
+
+The adapter runs inside either model's current Codex session; it has no model client or default to update. Use the live session's supported tools and normal effort. Astra 6.3 [Persistent mode](https://learn.chatgpt.com/docs/long-running-work) is optional host configuration, not an adapter requirement and not available merely because Astra 6.3 is listed. Do not switch models, request persistent reasoning, or substitute a fallback inside a pstack workflow; if a user-specified surface or mode is absent, disclose the limitation. Preserve scope, current-candidate evidence and the local-only stop point in every mode.
+
 Official references checked during authoring: [Build skills](https://learn.chatgpt.com/docs/build-skills) describes repository `.agents/skills` discovery and required metadata; [Agent approvals and security](https://learn.chatgpt.com/docs/agent-approvals-security) separates sandbox controls from approval policy. Installed host capabilities and permissions remain authoritative for execution.

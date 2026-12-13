@@ -5,7 +5,7 @@ description: Build or execute a scoped verification recipe from a project's real
 
 # Verify a claim
 
-Read [boundaries](../../../docs/BOUNDARIES.md) and [capabilities](../../../docs/CAPABILITIES.md). Adapted from pstack's create/maintain-verification-skill and prove-it-works workflows; see [provenance](../../../docs/PROVENANCE.md).
+Resolve symlinked skill paths before following references. Read the [boundaries](../../../docs/BOUNDARIES.md). Check [host capabilities](../../../docs/CAPABILITIES.md) when launch or verification depends on an uncertain tool or mode. Adapted from pstack's create/maintain-verification-skill and prove-it-works workflows; see [provenance](../../../docs/PROVENANCE.md).
 
 Name the claim and target baseline. Read project instructions and inspect the relevant scripts before executing anything. Identify the surface, launch method, driver, observable evidence and isolation model. Reuse existing harnesses. Do not install dependencies or fix a broken app to make the verification pass unless separately authorized.
 

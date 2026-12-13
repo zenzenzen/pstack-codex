@@ -5,7 +5,7 @@ description: Plan a bounded software change with dependencies, observable accept
 
 # Plan a change
 
-Read [boundaries](../../../docs/BOUNDARIES.md) and [capabilities](../../../docs/CAPABILITIES.md). Adapted from pstack's multi-phase-plan playbook; see [provenance](../../../docs/PROVENANCE.md).
+Resolve symlinked skill paths before following references. Read the [boundaries](../../../docs/BOUNDARIES.md). Check [host capabilities](../../../docs/CAPABILITIES.md) only if a needed tool or mode is uncertain. Adapted from pstack's multi-phase-plan playbook; see [provenance](../../../docs/PROVENANCE.md).
 
 Establish the target, user outcome, non-goals, applicable instructions and current baseline. Inspect only relevant source, package commands and tests. Preserve dirty state; record a commit if it exists, otherwise a file-hash snapshot. Resolve factual questions by reading available evidence. A planning request does not authorize building a prototype.
 
